@@ -1,0 +1,16 @@
+{
+  "id": "counter-display",
+  "name": "Counter Display",
+  "description": "Displays counter value received from events emitted by other panels.",
+  "inputs": [],
+  "outputs": [],
+  "actions": [],
+  "events": {
+    "emits": [],
+    "listens": ["counter.changed"]
+  },
+  "layout": {
+    "defaultSize": "small",
+    "dock": "center"
+  }
+}

@@ -1,0 +1,132 @@
+:root {
+  --bg-bg: #0d1117;
+  --text-fg: #e6edf3;
+  --bg-panel: #161b22;
+  --border-muted: #30363d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-bg);
+  color: var(--text-fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+}
+
+main {
+  min-height: 100vh;
+  padding: 0;
+  display: block;
+}
+
+.shell-layout {
+  display: grid;
+  grid-template-columns: 20% 60% 20%;
+  grid-template-rows: 1fr auto;
+  grid-template-areas:
+    "left center right"
+    "bottom bottom bottom";
+  height: 100vh;
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+
+.dock-left {
+  grid-area: left;
+  overflow-y: auto;
+}
+
+.dock-center {
+  grid-area: center;
+  overflow-y: auto;
+}
+
+.dock-right {
+  grid-area: right;
+  overflow-y: auto;
+}
+
+.dock-bottom {
+  grid-area: bottom;
+  overflow-x: auto;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  align-items: flex-start;
+}
+
+.size-small {
+  --panel-width: 300px;
+  --panel-height: 200px;
+}
+
+.size-medium {
+  --panel-width: 500px;
+  --panel-height: 300px;
+}
+
+.size-large {
+  --panel-width: 800px;
+  --panel-height: 400px;
+}
+
+.dock-left .panel-card,
+.dock-right .panel-card {
+  width: 100%;
+  max-width: var(--panel-width, 100%);
+}
+
+.dock-bottom .panel-card {
+  width: var(--panel-width, 300px);
+  flex-shrink: 0;
+}
+
+.dock-center .panel-card {
+  width: 100%;
+  max-width: var(--panel-width, 100%);
+}
+
+.shell-card {
+  padding: 0.75rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 0.5rem;
+  background: var(--bg-panel);
+  margin-bottom: 0.5rem;
+}
+
+.shell-card h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.shell-card p {
+  margin: 0;
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.shell-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.panel-card {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 0.5rem;
+  background: var(--bg-bg);
+}
+
+button {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.7rem;
+  border: 1px solid var(--border-muted);
+  border-radius: 0.4rem;
+  background: var(--bg-panel);
+  color: var(--text-fg);
+  cursor: pointer;
+}

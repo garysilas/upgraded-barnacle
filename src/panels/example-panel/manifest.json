@@ -1,0 +1,21 @@
+{
+  "id": "example-panel",
+  "name": "Example Panel",
+  "description": "Baseline panel used to validate registry-driven rendering.",
+  "inputs": [],
+  "outputs": ["count"],
+  "actions": [
+    {
+      "name": "example.increment",
+      "description": "Increment the local counter by one"
+    }
+  ],
+  "events": {
+    "emits": ["counter.changed"],
+    "listens": []
+  },
+  "layout": {
+    "defaultSize": "small",
+    "dock": "center"
+  }
+}

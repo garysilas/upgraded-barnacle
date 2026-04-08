@@ -1,0 +1,16 @@
+{
+  "id": "system-status",
+  "name": "System Status",
+  "description": "Displays live system introspection data: registered panels, actions, and active events.",
+  "inputs": [],
+  "outputs": [],
+  "actions": [],
+  "events": {
+    "emits": [],
+    "listens": []
+  },
+  "layout": {
+    "defaultSize": "small",
+    "dock": "left"
+  }
+}
